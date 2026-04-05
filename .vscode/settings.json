@@ -1,0 +1,21 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\saqib ahmed z\\esp\\v5.5\\esp-idf",
+  "idf.pythonInstallPath": "c:\\for_esp32_installetion\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.portWin": "COM5",
+  "idf.toolsPathWin": "c:\\for_esp32_installetion",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "clangd.path": "c:\\for_esp32_installetion\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\esp_projecteGGG\\hackathon_gg\\stage_one\\esp-now\\build"
+  ],
+  "idf.currentSetup": "C:\\Users\\saqib ahmed z\\esp\\v5.5\\esp-idf",
+  "idf.flashType": "UART"
+}
